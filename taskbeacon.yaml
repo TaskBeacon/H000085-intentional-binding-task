@@ -1,0 +1,23 @@
+id: H000085
+slug: intentional-binding-task
+title: Intentional Binding Task
+acquisition: behavior
+variant: html
+cognitive_domain:
+  - sense-of-agency
+  - time-perception
+  - action-outcome-processing
+maturity: draft
+version:
+  release_tag: v0.1.0
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: web
+evidence:
+  - https://doi.org/10.1177/0956797619842191
+  - https://doi.org/10.1371/journal.pone.0110118
+  - https://doi.org/10.3389/fnhum.2013.00514
+maintainer:
+  - TaskBeacon
+
